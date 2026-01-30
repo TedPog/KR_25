@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/main/480p15/partial_movie_files/Scene47/3632377057_1164819810_223132457.mp4'
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/main/480p15/partial_movie_files/Scene47/2240561153_2408024828_2919495465.mp4'
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/main/480p15/partial_movie_files/Scene47/2240561153_1453117002_3054248225.mp4'
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/main/480p15/partial_movie_files/Scene47/2240561153_1082230446_2932310672.mp4'
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/main/480p15/partial_movie_files/Scene47/2240561153_2408024828_1258664010.mp4'
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/main/480p15/partial_movie_files/Scene47/2240561153_3532967066_158459868.mp4'

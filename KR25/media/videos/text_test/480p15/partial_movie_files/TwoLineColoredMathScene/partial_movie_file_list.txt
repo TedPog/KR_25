@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/fpogu/manimations/KR25/media/videos/text_test/480p15/partial_movie_files/TwoLineColoredMathScene/3632377057_2408024828_712897879.mp4'
